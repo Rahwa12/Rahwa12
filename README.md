@@ -1,4 +1,4 @@
-## Hi there 👋
+## 👋 Hi, I'm Rahwa
 
 <!--
 **Rahwa12/Rahwa12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🎓 MSc in Computer Engineering | AI & Human-Centered Computing @ UniGe  
+- 🤖 Focused on Machine Learning and Responsible AI Systems  
+- 🔭 Currently working on ML-driven projects using Python and exploring real-world applications of AI
+📫 Connect: [Email](brahwa12@gmail.com)
